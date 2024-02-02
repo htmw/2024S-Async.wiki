@@ -8,6 +8,21 @@
 
 # Team Members
 
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Joseph Annunziata (<a href="mailto:student pace email id">ja80735p@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Faryal Alam (<a href="mailto:student pace email id">fa49024n@pace.edu)</a>)</td>
+    
+  </tr>
+  <tr>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Rene Irias (<a href="mailto:student pace email id">ri46600n@pace.edu)</a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Xi Zhou (<a href="mailto:student pace email id">xz48131p@pace.edu)</a>)</td>
+   
+  </tr>
+</table>
+   
+
+
 ***
 
 # Project Design
