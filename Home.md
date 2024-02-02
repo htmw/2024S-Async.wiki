@@ -1,4 +1,5 @@
 # SignIt - Pace Capstone Project 2024
+***
 # Project Description
 # Team Members
 # Project Design
@@ -13,3 +14,10 @@
 ## Retrospectives
 
 ## Team Working Agreement
+[CapstoneTeamAgreement.pdf](https://github.com/htmw/2024S-Async/files/14145890/CapstoneTeamAgreement.pdf)
+ | [CapstoneTeamAgreement.docx](https://github.com/htmw/2024S-Async/files/14145851/CapstoneTeamAgreement.docx)
+
+
+***
+
+***
