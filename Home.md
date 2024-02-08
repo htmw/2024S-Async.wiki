@@ -4,6 +4,10 @@
 
 # Project Description
 
+
+For people who have limited or no knowledge of sign language, the application we are developing is an analytical mobile application that recognizes and translates hand sign gestures into English. Unlike other apps designated for the deaf community that only focus on providing video lessons for educational purposes, our application allows for a live analysis and recognition of signed words in order to bridge the gap in communication between those who understand sign language and those who don’t.
+
+
 ***
 
 # Team Members
