@@ -11,12 +11,12 @@
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Joseph Annunziata (<a href="mailto:student pace email id">ja80735p@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Faryal Alam (<a href="mailto:student pace email id">fa49024n@pace.edu)</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Async/assets/120429178/93682e0a-fd66-4c85-990e-0170c8647106" width="250"><br />Faryal Alam (<a href="mailto:student pace email id">fa49024n@pace.edu)</a>)</td>
     
   </tr>
   <tr>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Rene Irias (<a href="mailto:student pace email id">ri46600n@pace.edu)</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Xi Zhou (<a href="mailto:student pace email id">xz48131p@pace.edu)</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Async/assets/120429178/ae4ce3a8-ed01-41ad-b71f-28b433890320" width="250"><br />Xi Zhou (<a href="mailto:student pace email id">xz48131p@pace.edu)</a>)</td>
    
   </tr>
 </table>
