@@ -49,6 +49,10 @@
 
 ## Retrospectives
 
+1. [Watch Sprint 1 Retrospective Video]() 
+<br />1a. [View Sprint 1 Retrospective Presentation Slides as PDF]()
+<br />1b. <a id="raw-url" href="">Download Retrospective Presentation Slides as PowerPoint</a>
+
 ## Team Working Agreement
 [Teamwork Agreement as PDF](https://github.com/htmw/2024S-Async/files/14145890/CapstoneTeamAgreement.pdf)
  | [Teamwork Agreement as Word Document](https://github.com/htmw/2024S-Async/files/14145851/CapstoneTeamAgreement.docx)
