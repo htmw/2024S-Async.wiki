@@ -50,8 +50,8 @@
 ## Retrospectives
 
 ## Team Working Agreement
-[CapstoneTeamAgreement.pdf](https://github.com/htmw/2024S-Async/files/14145890/CapstoneTeamAgreement.pdf)
- | [CapstoneTeamAgreement.docx](https://github.com/htmw/2024S-Async/files/14145851/CapstoneTeamAgreement.docx)
+[Teamwork Agreement as PDF](https://github.com/htmw/2024S-Async/files/14145890/CapstoneTeamAgreement.pdf)
+ | [Teamwork Agreement as Word Document](https://github.com/htmw/2024S-Async/files/14145851/CapstoneTeamAgreement.docx)
 
 
 ***
