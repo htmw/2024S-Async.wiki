@@ -12,10 +12,10 @@ For people who have limited or no knowledge of sign language, the application we
 
 # Team Members
 
-<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+<table style="width:100%" border="1" cellspacing="4" cellpadding="0">
   <tr>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Joseph Annunziata (<a href="mailto:student pace email id">ja80735p@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Async/assets/120429178/93682e0a-fd66-4c85-990e-0170c8647106" width="250"><br />Faryal Alam (<a href="mailto:student pace email id">fa49024n@pace.edu)</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Async/assets/120429178/93682e0a-fd66-4c85-990e-0170c8647106" width="135"><br />Faryal Alam (<a href="mailto:student pace email id">fa49024n@pace.edu)</a>)</td>
     
   </tr>
   <tr>
@@ -36,6 +36,7 @@ For people who have limited or no knowledge of sign language, the application we
 # Languages and Tools
 
 ## Programming Languages
+
 
 <table style="width:100%" border="1" cellspacing="1" cellpadding="1">
   <tr>
