@@ -37,10 +37,10 @@ For people who have limited or no knowledge of sign language, the application we
 
 ## Programming Languages
 
-<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+<table style="width:100%" border="1" cellspacing="1" cellpadding="1">
   <tr>
-    <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" width="250"><br />Python</td>
-    <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" width="250"><br />Java</td>
+    <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" width="100"><br />Python</td>
+    <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" width="100"><br />Java</td>
     
   </tr>
 </table>
@@ -48,29 +48,29 @@ For people who have limited or no knowledge of sign language, the application we
 
  ## Tools
 
-<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+<table style="width:100%" border="1" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original-wordmark.svg" width="250"><br />Android Studio</td>
-    <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original-wordmark.svg" width="250"><br />Github</td>
+    <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original-wordmark.svg" width="100"><br />Android Studio</td>
+    <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original-wordmark.svg" width="100"><br />Github</td>
     
   </tr>
 </table>
 
 ## Database
 
-<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+<table style="width:100%" border="1" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original-wordmark.svg" width="250"><br />MongoDB</td>
+    <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original-wordmark.svg" width="100"><br />MongoDB</td>
    
   </tr>
 </table>
 
 ## Machine Learning Software
 
-<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+<table style="width:100%" border="1" cellspacing="1" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original-wordmark.svg" width="250"><br />OpenCV</td>
-    <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original-wordmark.svg" width="250"><br />TensorFlow</td>
+    <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original-wordmark.svg" width="100"><br />OpenCV</td>
+    <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original-wordmark.svg" width="100"><br />TensorFlow</td>
     
   </tr>
 </table>
