@@ -47,11 +47,19 @@ For people who have limited or no knowledge of sign language, the application we
 </table>
 
 
+            
+          
+            
+            
+          
+          
+
+
  ## Tools
 
 <table style="width:100%" border="1" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original-wordmark.svg" width="100"><br />Android Studio</td>
+    <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg" width="100"><br />Android Studio</td>
     <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original-wordmark.svg" width="100"><br />Github</td>
     
   </tr>
