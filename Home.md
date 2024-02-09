@@ -14,12 +14,12 @@ For people who have limited or no knowledge of sign language, the application we
 
 <table style="width:100%" border="1" cellspacing="4" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Joseph Annunziata (<a href="mailto:student pace email id">ja80735p@pace.edu</a>)<br /> Scrum Master/ <br /> Machine Learning Engineer</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Async/assets/120429178/93682e0a-fd66-4c85-990e-0170c8647106" width="135"><br />Faryal Alam (<a href="mailto:student pace email id">fa49024n@pace.edu</a>)<br /> UI Developer/ <br /> Testing Engineer</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Async/assets/120429178/bdbd51a9-938f-4e71-a071-aea840229926" width="250"><br />Joseph Annunziata (<a href="mailto:student pace email id">ja80735p@pace.edu</a>)<br /> Scrum Master/ <br /> Machine Learning Engineer</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Async/assets/120429178/93682e0a-fd66-4c85-990e-0170c8647106" width="200"><br />Faryal Alam (<a href="mailto:student pace email id">fa49024n@pace.edu</a>)<br /> UI Developer/ <br /> Testing Engineer</td>
     
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Rene Irias (<a href="mailto:student pace email id">ri46600n@pace.edu)</a>)<br /> Fullstack Developer/ <br /> UI Developer</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Async/assets/120429178/734eb3a9-d8d9-4a14-aeb1-880c0842c878" width="250"><br />Rene Irias (<a href="mailto:student pace email id">ri46600n@pace.edu)</a>)<br /> Fullstack Developer/ <br /> UI Developer</td>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Async/assets/120429178/ae4ce3a8-ed01-41ad-b71f-28b433890320" width="250"><br />Xi Zhou (<a href="mailto:student pace email id">xz48131p@pace.edu)</a>)<br /> Backend Developer <br /> Machine Learning Engineer</td>
    
   </tr>
