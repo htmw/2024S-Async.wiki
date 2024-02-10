@@ -106,7 +106,6 @@ For people who have limited or no knowledge of sign language, the application we
 
 1. [Watch Sprint 1 Retrospective Video](https://www.youtube.com/watch?v=BM39npXTPgw) 
 <br />1a. [View Sprint 1 Retrospective Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14228226/Retrospective.1Slides.pdf)
-<br />1b. <a id="raw-url" href="">Download Retrospective Presentation Slides as PowerPoint</a>
 
 ## Team Working Agreement
 [Teamwork Agreement as PDF](https://github.com/htmw/2024S-Async/files/14145890/CapstoneTeamAgreement.pdf)
