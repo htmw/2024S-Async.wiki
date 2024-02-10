@@ -100,7 +100,7 @@ For people who have limited or no knowledge of sign language, the application we
 
 ## Sprint Burndown Charts and Completed Tasks
 
-[Sprint 1 Burndown Chart and Completed Tasks as PDF]()
+[Sprint 1 Burndown Chart and Completed Tasks as PDF](https://github.com/htmw/2024S-Async/files/14230742/Sprint.1.Burndown.Chart.and.Completed.Tasks.pdf)
 
 ## Retrospectives
 
