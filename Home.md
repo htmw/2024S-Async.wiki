@@ -1,4 +1,4 @@
-# SignIt - Pace Capstone Project 2024
+# SignIt - Team Async - Pace Capstone Project 2024
 
 ***
 
