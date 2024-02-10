@@ -102,6 +102,8 @@ For people who have limited or no knowledge of sign language, the application we
 
 ## Sprint Burndown Charts and Completed Tasks
 
+[Sprint 1 Burndown Chart and Completed Tasks as PDF]()
+
 ## Retrospectives
 
 1. [Watch Sprint 1 Retrospective Video](https://www.youtube.com/watch?v=BM39npXTPgw) 
