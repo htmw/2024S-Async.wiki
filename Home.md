@@ -31,6 +31,8 @@ For people who have limited or no knowledge of sign language, the application we
 
 # Project Design
 
+Our project will be a mobile application built in Android Studio. We will create a 
+
 ***
 
 # Languages and Tools
@@ -94,7 +96,7 @@ For people who have limited or no knowledge of sign language, the application we
 
 ### Sprint 1
 
-1. [Watch Deliverable 1 Presentation Video]() 
+1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=XvLAv4Khqdo) 
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14230730/Deliverable1.pdf)
 <br />1b. [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Async/files/14230731/Deliverable.1.PPT.pptx)
 
