@@ -97,8 +97,8 @@ Our project will be a mobile application built in Android Studio. It will utiliz
 ### Sprint 1
 
 1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=XvLAv4Khqdo) 
-<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14230730/Deliverable1.pdf)
-<br />1b. [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Async/files/14230731/Deliverable.1.PPT.pptx)
+<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14230890/Deliverable1.pdf)
+<br />1b. [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Async/files/14230893/Deliverable.1.PPT.pptx)
 
 ## Sprint Burndown Charts and Completed Tasks
 
