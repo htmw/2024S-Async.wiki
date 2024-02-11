@@ -19,8 +19,8 @@ For people who have limited or no knowledge of sign language, the application we
     
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Async/assets/120429178/734eb3a9-d8d9-4a14-aeb1-880c0842c878" width="250"><br />Rene Irias (<a href="mailto:student pace email id">ri46600n@pace.edu)</a>)<br /> Fullstack Developer/ <br /> UI Developer</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Async/assets/120429178/ae4ce3a8-ed01-41ad-b71f-28b433890320" width="250"><br />Xi Zhou (<a href="mailto:student pace email id">xz48131p@pace.edu)</a>)<br /> Backend Developer <br /> Machine Learning Engineer</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Async/assets/120429178/734eb3a9-d8d9-4a14-aeb1-880c0842c878" width="250"><br />Rene Irias (<a href="mailto:student pace email id">ri46600n@pace.edu</a>)<br /> Fullstack Developer/ <br /> UI Developer</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Async/assets/120429178/ae4ce3a8-ed01-41ad-b71f-28b433890320" width="250"><br />Xi Zhou (<a href="mailto:student pace email id">xz48131p@pace.edu</a>)<br /> Backend Developer <br /> Machine Learning Engineer</td>
    
   </tr>
 </table>
