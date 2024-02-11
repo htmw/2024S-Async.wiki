@@ -31,7 +31,7 @@ For people who have limited or no knowledge of sign language, the application we
 
 # Project Design
 
-Our project will be a mobile application built in Android Studio. We will create a 
+Our project will be a mobile application built in Android Studio. It will utilize a phone or tablet's camera to analyze hand gestures in real-time with the assistance of a Machine Learning model that is trained on recognizing sign language motions. It will then compare the gestures with a library of pre-recorded gestures to assist in translation efforts. The mobile application will have a simple user interface to toggle between the camera view and translation page. The application will utilize Tensorflow, OpenCV, and MongoDB for the backend operations of Machine Learning.
 
 ***
 
