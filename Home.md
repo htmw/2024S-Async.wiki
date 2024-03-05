@@ -132,9 +132,10 @@ Our project will be a mobile application built in Android Studio. It will utiliz
 # Additional Project Artifacts
 
 ## Product Personas
-[Persona 1]()
-<br />[Persona 2]()
-<br />[Persona 3]()
+[Persona 1](https://github.com/htmw/2024S-Async/files/14501763/Persona1Slide.pdf)
+<br />[Persona 2](https://github.com/htmw/2024S-Async/files/14501765/Persona2Slide.pdf)
+<br />[Persona 3](https://github.com/htmw/2024S-Async/files/14501768/Persona3Slide.pdf)
+
 
 ## Acceptance Criteria
 [View Acceptance Criteria Spreadsheet as PDF]()
