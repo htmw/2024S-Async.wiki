@@ -105,13 +105,13 @@ Our project will be a mobile application built in Android Studio. It will utiliz
 2. [Watch Deliverable 2 Presentation Video]() 
 <br />2a. [View Deliverable 2 Presentation Slides as PDF]()
 <br />2b. [Download Deliverable 2 Presentation Slides as PowerPoint]()
-<br />2c. [Protype]()
+<br />2c. [Prototype]()
 <br />2d. [Demo]()
 <br />2e. [Sprint 2 Source Code]()
 
 ## Sprint Burndown Charts and Completed Tasks
 [Sprint 1 Completed Tasks as PDF]()
-[Sprint 2 Burndown Chart and Completed Tasks as PDF]()
+<br />[Sprint 2 Burndown Chart and Completed Tasks as PDF]()
 
 ## Retrospectives
 
@@ -126,8 +126,8 @@ Our project will be a mobile application built in Android Studio. It will utiliz
  | [Teamwork Agreement as Word Document](https://github.com/htmw/2024S-Async/files/14145851/CapstoneTeamAgreement.docx)
 
 ## Architecture Diagram
-[Conceptual Diagram]() |
-[Sequence Diagram]()
+[Conceptual Diagram]()
+<br >[Sequence Diagram]()
 
 # Additional Project Artifacts
 
