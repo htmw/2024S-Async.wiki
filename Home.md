@@ -44,6 +44,8 @@ Our project will be a mobile application built in Android Studio. It will utiliz
   <tr>
     <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" width="100"><br />Python</td>
     <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" width="100"><br />Java</td>
+    <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" /><br />Kotlin</td>
+
     
   </tr>
 </table>
