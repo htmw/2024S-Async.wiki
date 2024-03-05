@@ -100,19 +100,49 @@ Our project will be a mobile application built in Android Studio. It will utiliz
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14230890/Deliverable1.pdf)
 <br />1b. [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Async/files/14230893/Deliverable.1.PPT.pptx)
 
-## Sprint Burndown Charts and Completed Tasks
+### Sprint 2
 
-[Sprint 1 Burndown Chart and Completed Tasks as PDF](https://github.com/htmw/2024S-Async/files/14230742/Sprint.1.Burndown.Chart.and.Completed.Tasks.pdf)
+2. [Watch Deliverable 2 Presentation Video]() 
+<br />2a. [View Deliverable 2 Presentation Slides as PDF]()
+<br />2b. [Download Deliverable 2 Presentation Slides as PowerPoint]()
+<br />2c. [Protype]()
+<br />2d. [Demo]()
+<br />2e. [Sprint 2 Source Code]()
+
+## Sprint Burndown Charts and Completed Tasks
+[Sprint 1 Completed Tasks as PDF]()
+[Sprint 2 Burndown Chart and Completed Tasks as PDF]()
 
 ## Retrospectives
 
 1. [Watch Sprint 1 Retrospective Video](https://www.youtube.com/watch?v=z4smtd-wg5A) 
 <br />1a. [View Sprint 1 Retrospective Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14228226/Retrospective.1Slides.pdf)
 
+2. [Watch Sprint 2 Retrospective Video]() 
+<br />2a. [View Sprint 2 Retrospective Presentation Slides as PDF]()
+
 ## Team Working Agreement
 [Teamwork Agreement as PDF](https://github.com/htmw/2024S-Async/files/14145890/CapstoneTeamAgreement.pdf)
  | [Teamwork Agreement as Word Document](https://github.com/htmw/2024S-Async/files/14145851/CapstoneTeamAgreement.docx)
 
+## Architecture Diagram
+[Conceptual Diagram]() |
+[Sequence Diagram]()
+
+# Additional Project Artifacts
+
+## Product Personas
+[Persona 1]()
+<br />[Persona 2]()
+<br />[Persona 3]()
+
+## Acceptance Criteria
+[View Acceptance Criteria Spreadsheet as PDF]()
+<br />[View Acceptance Criteria Spreadsheet as Excel Workbook]()
+
+## Application Test Cases
+[View Test Cases Spreadsheet as PDF]()
+<br />[View Test Cases Spreadsheet as Excel Workbook]()
 
 ***
 
