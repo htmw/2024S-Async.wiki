@@ -139,6 +139,9 @@ Our project will be a mobile application built in Android Studio. It will utiliz
 <br />[Persona 2](https://github.com/htmw/2024S-Async/files/14501765/Persona2Slide.pdf)
 <br />[Persona 3](https://github.com/htmw/2024S-Async/files/14501768/Persona3Slide.pdf)
 
+## User Stories
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024S-Async/files/14517777/UserStoriesPDF.pdf)
+<br />[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024S-Async/files/14517779/UserStoriesExcel.xlsx)
 
 ## Acceptance Criteria
 [View Acceptance Criteria Spreadsheet as PDF]()
