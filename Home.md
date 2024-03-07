@@ -125,8 +125,9 @@ Our project will be a mobile application built in Android Studio. It will utiliz
 <br />2a. [View Sprint 2 Retrospective Presentation Slides as PDF]()
 
 ## Team Working Agreement
-[Teamwork Agreement as PDF](https://github.com/htmw/2024S-Async/files/14145890/CapstoneTeamAgreement.pdf)
- | [Teamwork Agreement as Word Document](https://github.com/htmw/2024S-Async/files/14145851/CapstoneTeamAgreement.docx)
+[Teamwork Agreement as PDF](https://github.com/htmw/2024S-Async/files/14517954/CapstoneTeamAgreement.pdf)
+ | [Teamwork Agreement as Word Document](https://github.com/htmw/2024S-Async/files/14517956/CapstoneTeamAgreement.docx)
+
 
 ## Architecture Diagram
 [Conceptual Diagram]()
