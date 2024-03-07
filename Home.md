@@ -141,7 +141,7 @@ Our project will be a mobile application built in Android Studio. It will utiliz
 
 ## User Stories
 [View User Stories Spreadsheet as PDF](https://github.com/htmw/2024S-Async/files/14517777/UserStoriesPDF.pdf)
-<br />[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024S-Async/files/14517779/UserStoriesExcel.xlsx)
+<br />[View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2024S-Async/files/14517779/UserStoriesExcel.xlsx)
 
 ## Acceptance Criteria
 [View Acceptance Criteria Spreadsheet as PDF]()
