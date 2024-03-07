@@ -113,7 +113,8 @@ Our project will be a mobile application built in Android Studio. It will utiliz
 
 ## Sprint Burndown Charts and Completed Tasks
 [Sprint 1 Completed Tasks as PDF]()
-<br />[Sprint 2 Burndown Chart and Completed Tasks as PDF]()
+<br />[Sprint 2 Burndown Chart and Completed Tasks as PDF](https://github.com/htmw/2024S-Async/files/14517759/Sprint2BurnoutChart_TasksPDF.pdf)
+
 
 ## Retrospectives
 
