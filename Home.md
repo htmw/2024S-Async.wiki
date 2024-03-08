@@ -145,8 +145,9 @@ Our project will be a mobile application built in Android Studio. It will utiliz
 <br />[View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2024S-Async/files/14517779/UserStoriesExcel.xlsx)
 
 ## Acceptance Criteria
-[View Acceptance Criteria Spreadsheet as PDF]()
-<br />[View Acceptance Criteria Spreadsheet as Excel Workbook]()
+[View Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2024S-Async/files/14532114/Acceptance_Criteria_SignIt-1.pdf)
+<br />[View Acceptance Criteria Spreadsheet as Excel Workbook](https://github.com/htmw/2024S-Async/files/14532111/Acceptance_Criteria_SignIt.1.xlsx)
+
 
 ## Application Test Cases
 [View Test Cases Spreadsheet as PDF](https://github.com/htmw/2024S-Async/files/14532087/SignIT_TestCase_3_7_2024.pdf)
