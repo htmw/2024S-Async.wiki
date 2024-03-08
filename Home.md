@@ -130,8 +130,9 @@ Our project will be a mobile application built in Android Studio. It will utiliz
 
 
 ## Architecture Diagram
-[Conceptual Diagram]()
-<br >[Sequence Diagram]()
+[Conceptual Diagram](https://github.com/htmw/2024S-Async/files/14542924/ConceptualArchitectureDiagram.pdf)
+<br >[Sequence Diagram](https://github.com/htmw/2024S-Async/files/14542930/SequenceDiagram.pdf)
+
 
 # Additional Project Artifacts
 
