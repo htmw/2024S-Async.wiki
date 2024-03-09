@@ -125,7 +125,8 @@ Our project will be a mobile application built in Android Studio. It will utiliz
 <br />1a. [View Sprint 1 Retrospective Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14228226/Retrospective.1Slides.pdf)
 
 2. [Watch Sprint 2 Retrospective Video]() 
-<br />2a. [View Sprint 2 Retrospective Presentation Slides as PDF]()
+<br />2a. [View Sprint 2 Retrospective Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14544261/Retrospective2Slides.pdf)
+
 
 ## Team Working Agreement
 [Teamwork Agreement as PDF](https://github.com/htmw/2024S-Async/files/14517954/CapstoneTeamAgreement.pdf)
