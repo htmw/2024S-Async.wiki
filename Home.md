@@ -123,10 +123,10 @@ Our project will be a mobile application built in Android Studio. It will utiliz
 
 ## Retrospectives
 
-1. [Watch Sprint 1 Retrospective Video](https://www.youtube.com/watch?v=z4smtd-wg5A) 
+1. [Watch Sprint 1 Retrospective Video](https://www.youtube.com/watch?v=z4smtd-wg5A) | [Download Sprint 1 Retrospective Video]() 
 <br />1a. [View Sprint 1 Retrospective Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14228226/Retrospective.1Slides.pdf)
 
-2. [Watch Sprint 2 Retrospective Video](https://www.youtube.com/watch?v=skSgQEzacMk) 
+2. [Watch Sprint 2 Retrospective Video](https://www.youtube.com/watch?v=skSgQEzacMk) | [Download Sprint 2 Retrospective Video]() 
 <br />2a. [View Sprint 2 Retrospective Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14544289/Retrospective2Slides.pdf)
 
 
