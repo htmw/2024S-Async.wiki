@@ -101,10 +101,10 @@ Our project will be a mobile application built in Android Studio. It will utiliz
 
 ### Sprint 1
 
-[Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=XvLAv4Khqdo) 
-| [Download Deliverable 1 Presentation Video] ()
-<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14230890/Deliverable1.pdf)
-<br />1b. [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Async/files/14230893/Deliverable.1.PPT.pptx)
+1a. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=XvLAv4Khqdo) 
+| [Download Deliverable 1 Presentation Video]()
+<br />1b. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14230890/Deliverable1.pdf) |
+[Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Async/files/14230893/Deliverable.1.PPT.pptx)
 
 ### Sprint 2
 
@@ -113,7 +113,7 @@ Our project will be a mobile application built in Android Studio. It will utiliz
 <br />2b. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14551211/Deliverable2SlidesasPDF.pdf)
 | [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Async/files/14551215/Deliverable.2.PPT.FInal.pptx)
 <br />2c. [Prototype]()
-<br />2d. [Demo](https://youtu.be/KFyrCrHKfD0)
+<br />2d. [Demo](https://youtu.be/KFyrCrHKfD0) | [Download Demo Video]()
 <br />2e. [Sprint 2 Source Code](https://github.com/htmw/2024S-Async.git)
 
 ## Sprint Burndown Charts and Completed Tasks
