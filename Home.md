@@ -107,9 +107,9 @@ Our project will be a mobile application built in Android Studio. It will utiliz
 
 ### Sprint 2
 
-2. [Watch Deliverable 2 Presentation Video]() 
-<br />2a. [View Deliverable 2 Presentation Slides as PDF]()
-<br />2b. [Download Deliverable 2 Presentation Slides as PowerPoint]()
+2. [Watch Deliverable 2 Presentation Video](https://youtu.be/rlFAYP946CM) 
+<br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14551211/Deliverable2SlidesasPDF.pdf)
+<br />2b. [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Async/files/14551215/Deliverable.2.PPT.FInal.pptx)
 <br />2c. [Prototype]()
 <br />2d. [Demo]()
 <br />2e. [Sprint 2 Source Code](https://github.com/htmw/2024S-Async.git)
