@@ -113,7 +113,7 @@ Our project will be a mobile application built in Android Studio. It will utiliz
 <br />2b. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14551211/Deliverable2SlidesasPDF.pdf)
 | [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Async/files/14551215/Deliverable.2.PPT.FInal.pptx)
 <br />2c. [Prototype]()
-<br />2d. [Demo](https://youtu.be/KFyrCrHKfD0) | [Download Demo Video]()
+<br />2d. [Watch Demo Video](https://youtu.be/KFyrCrHKfD0) | [Download Demo Video](https://github.com/htmw/2024S-Async/assets120429178/38b31ff3-1528-40fa-9829-74633608e802)
 <br />2e. [Sprint 2 Source Code](https://github.com/htmw/2024S-Async.git)
 
 ## Sprint Burndown Charts and Completed Tasks
