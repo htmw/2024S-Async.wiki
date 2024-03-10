@@ -109,7 +109,7 @@ Our project will be a mobile application built in Android Studio. It will utiliz
 ### Sprint 2
 
 2.a [Watch Deliverable 2 Presentation Video](https://youtu.be/rlFAYP946CM) 
-| [Download Deliverable 2 Presentation Video]()
+| [Download Deliverable 2 Presentation Video](https://github.com/htmw/2024S-Async/files/14551562/SignIt-Deliverable-21.zip)
 <br />2b. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14551211/Deliverable2SlidesasPDF.pdf)
 | [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Async/files/14551215/Deliverable.2.PPT.FInal.pptx)
 <br />2c. [Prototype](https://www.figma.com/file/T69lVDZ4oEmE5jSkzoquN9/SignIt-Prototype?type=whiteboard&node-id=0%3A1&t=TqcwBQDfAWzZ1G6r-1)
