@@ -102,7 +102,7 @@ Our project will be a mobile application built in Android Studio. It will utiliz
 ### Sprint 1
 
 1a. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=XvLAv4Khqdo) 
-| [Download Deliverable 1 Presentation Video]()
+| [Download Deliverable 1 Presentation Video](https://github.com/htmw/2024S-Async/assets/120429178/bf1793aa-1b7c-42b5-8320-444d7df76ad3)
 <br />1b. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14230890/Deliverable1.pdf) |
 [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Async/files/14230893/Deliverable.1.PPT.pptx)
 
