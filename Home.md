@@ -116,10 +116,20 @@ Our project will be a mobile application built in Android Studio. It will utiliz
 <br />2d. [Watch Demo Video](https://youtu.be/KFyrCrHKfD0) | [Download Demo Video](https://github.com/htmw/2024S-Async/assets120429178/38b31ff3-1528-40fa-9829-74633608e802)
 <br />2e. [Sprint 2 Source Code](https://github.com/htmw/2024S-Async.git)
 
+### Sprint 3
+
+2.a [Watch Deliverable 3 Presentation Video]( 
+| [Download Deliverable 3 Presentation Video]()
+<br />2b. [View Deliverable 3 Presentation Slides as PDF]()
+| [Download Deliverable 3 Presentation Slides as PowerPoint]()
+<br />2c. [Prototype](https://www.figma.com/file/T69lVDZ4oEmE5jSkzoquN9/SignIt-Prototype?type=whiteboard&node-id=0%3A1&t=TqcwBQDfAWzZ1G6r-1)
+<br />2d. [Watch Demo Video]() | [Download Demo Video]()
+<br />2e. [Sprint 3 Source Code]()
+
 ## Sprint Burndown Charts and Completed Tasks
 [Sprint 1 Completed Tasks as PDF](https://github.com/htmw/2024S-Async/files/14517906/Sprint1CompletedTasks.pdf)
 <br />[Sprint 2 Burndown Chart and Completed Tasks as PDF](https://github.com/htmw/2024S-Async/files/14517759/Sprint2BurnoutChart_TasksPDF.pdf)
-
+<br />[Sprint 3 Burndown Chart and Completed Tasks as PDF]()
 
 ## Retrospectives
 
@@ -129,7 +139,8 @@ Our project will be a mobile application built in Android Studio. It will utiliz
 2. [Watch Sprint 2 Retrospective Video](https://www.youtube.com/watch?v=skSgQEzacMk) | [Download Sprint 2 Retrospective Video](https://github.com/htmw/2024S-Async/assets/120429178/a617c2e7-256e-4b49-9a21-9586737d80c7) 
 <br />2a. [View Sprint 2 Retrospective Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14544289/Retrospective2Slides.pdf)
 
-
+2. [Watch Sprint 3 Retrospective Video]() | [Download Sprint 3 Retrospective Video]() 
+<br />2a. [View Sprint 3 Retrospective Presentation Slides as PDF]()
 
 ## Team Working Agreement
 [Teamwork Agreement as PDF](https://github.com/htmw/2024S-Async/files/14517954/CapstoneTeamAgreement.pdf)
@@ -139,7 +150,7 @@ Our project will be a mobile application built in Android Studio. It will utiliz
 ## Architecture Diagram
 [Conceptual Diagram](https://github.com/htmw/2024S-Async/files/14542924/ConceptualArchitectureDiagram.pdf)
 <br >[Sequence Diagram](https://github.com/htmw/2024S-Async/files/14542930/SequenceDiagram.pdf)
-
+<br >[Class Diagram (UML Diagram)]()
 
 # Additional Project Artifacts
 
