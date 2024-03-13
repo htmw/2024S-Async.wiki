@@ -118,7 +118,7 @@ Our project will be a mobile application built in Android Studio. It will utiliz
 
 ### Sprint 3
 
-2.a [Watch Deliverable 3 Presentation Video]( 
+2.a [Watch Deliverable 3 Presentation Video]()
 | [Download Deliverable 3 Presentation Video]()
 <br />2b. [View Deliverable 3 Presentation Slides as PDF]()
 | [Download Deliverable 3 Presentation Slides as PowerPoint]()
