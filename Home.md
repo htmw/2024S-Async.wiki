@@ -108,7 +108,7 @@ Our project will be a mobile application built in Android Studio. It will utiliz
 
 ### Sprint 2
 
-2.a [Watch Deliverable 2 Presentation Video](https://youtu.be/rlFAYP946CM) 
+2.a [Watch Deliverable 2 Presentation Video](https://youtu.be/OWpinQrePz4) 
 | [Download Deliverable 2 Presentation Video](https://github.com/htmw/2024S-Async/files/14551562/SignIt-Deliverable-21.zip)
 <br />2b. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14551211/Deliverable2SlidesasPDF.pdf)
 | [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Async/files/14551215/Deliverable.2.PPT.FInal.pptx)
@@ -136,7 +136,7 @@ Our project will be a mobile application built in Android Studio. It will utiliz
 1. [Watch Sprint 1 Retrospective Video](https://www.youtube.com/watch?v=z4smtd-wg5A) | [Download Sprint 1 Retrospective Video](https://github.com/htmw/2024S-Async/assets/120429178/e50eadc9-46fc-4fe8-a66f-074bf419a40c) 
 <br />1a. [View Sprint 1 Retrospective Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14228226/Retrospective.1Slides.pdf)
 
-2. [Watch Sprint 2 Retrospective Video](https://www.youtube.com/watch?v=skSgQEzacMk) | [Download Sprint 2 Retrospective Video](https://github.com/htmw/2024S-Async/assets/120429178/a617c2e7-256e-4b49-9a21-9586737d80c7) 
+2. [Watch Sprint 2 Retrospective Video](https://youtu.be/gN-ifYpWkTg) | [Download Sprint 2 Retrospective Video](https://github.com/htmw/2024S-Async/assets/120429178/a617c2e7-256e-4b49-9a21-9586737d80c7) 
 <br />2a. [View Sprint 2 Retrospective Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14544289/Retrospective2Slides.pdf)
 
 2. [Watch Sprint 3 Retrospective Video]() | [Download Sprint 3 Retrospective Video]() 
