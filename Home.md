@@ -90,7 +90,14 @@ Our project will be a mobile application built in Android Studio. It will utiliz
     
   </tr>
 </table>
-         
+
+# SignIt Final Artifacts
+
+## Application Manuals
+
+### SignIt Technical Paper   
+[View Technical Paper as PDF]()
+| [Download Technical Paper as Word Document]()      
 
 ***
 # CS691 Deliverables
