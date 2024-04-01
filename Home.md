@@ -131,7 +131,7 @@ Our project will be a mobile application built in Android Studio. It will utiliz
 | [Download Deliverable 3 Presentation Slides as PowerPoint]()
 <br />2c. [Prototype](https://www.figma.com/file/T69lVDZ4oEmE5jSkzoquN9/SignIt-Prototype?type=whiteboard&node-id=0%3A1&t=TqcwBQDfAWzZ1G6r-1)
 <br />2d. [Watch Demo Video]() | [Download Demo Video]()
-<br />2e. [Sprint 3 Source Code]()
+<br />2e. [Sprint 3 Source Code](https://github.com/htmw/2024S-Async.git)
 
 ## Sprint Burndown Charts and Completed Tasks
 [Sprint 1 Completed Tasks as PDF](https://github.com/htmw/2024S-Async/files/14517906/Sprint1CompletedTasks.pdf)
