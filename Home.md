@@ -170,8 +170,9 @@ Our project will be a mobile application built in Android Studio. It will utiliz
 <br />[Persona 3](https://github.com/htmw/2024S-Async/files/14501768/Persona3Slide.pdf)
 
 ## User Stories
-[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024S-Async/files/14517777/UserStoriesPDF.pdf)
-<br />[View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2024S-Async/files/14517779/UserStoriesExcel.xlsx)
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024S-Async/files/14829560/UserStoriesUpdatedpdf.pdf)
+<br />[View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2024S-Async/files/14829558/UserStoriesExcelUpdated.xlsx)
+
 
 ## Acceptance Criteria
 [View Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2024S-Async/files/14532114/Acceptance_Criteria_SignIt-1.pdf)
