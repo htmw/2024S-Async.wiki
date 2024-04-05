@@ -148,7 +148,8 @@ Our project will be a mobile application built in Android Studio. It will utiliz
 <br />2a. [View Sprint 2 Retrospective Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14544289/Retrospective2Slides.pdf)
 
 2. [Watch Sprint 3 Retrospective Video]() | [Download Sprint 3 Retrospective Video]() 
-<br />2a. [View Sprint 3 Retrospective Presentation Slides as PDF]()
+<br />2a. [View Sprint 3 Retrospective Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14878885/Retrospective3Slides.pdf)
+
 
 ## Team Working Agreement
 [Teamwork Agreement as PDF](https://github.com/htmw/2024S-Async/files/14824895/CapstoneTeamAgreement.pdf)
@@ -157,7 +158,7 @@ Our project will be a mobile application built in Android Studio. It will utiliz
 
 
 ## Architecture Diagram
-[Conceptual Diagram](https://github.com/htmw/2024S-Async/files/14542924/ConceptualArchitectureDiagram.pdf)
+[Conceptual Diagram](https://github.com/htmw/2024S-Async/files/14878890/ConceptualArchitectureModelSprint3.pdf)
 <br >[Sequence Diagram](https://github.com/htmw/2024S-Async/files/14542930/SequenceDiagram.pdf)
 <br >[Class Diagram (UML Diagram)](https://github.com/htmw/2024S-Async/files/14827192/Class_UML_Diagram.pdf)
 
