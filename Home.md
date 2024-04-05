@@ -86,6 +86,7 @@ Our project will be a mobile application built in Android Studio. It will utiliz
 width="100"><br />YOLOv5</td>
     <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original-wordmark.svg" width="100"><br />OpenCV</td>
     <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original-wordmark.svg" width="100"><br />TensorFlow</td>
+   <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Async/assets/120429178/786687b1-98df-4c2b-bcaa-8bea56209885" width="100"><br />LabelIMG</td>
     
     
   </tr>
