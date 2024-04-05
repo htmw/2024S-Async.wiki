@@ -31,7 +31,7 @@ For people who have limited or no knowledge of sign language, the application we
 
 # Project Design
 
-Our project will be a mobile application built in Android Studio. It will utilize a phone or tablet's camera to analyze hand gestures in real-time with the assistance of a Machine Learning model that is trained on recognizing sign language motions. It will then compare the gestures with a library of pre-recorded gestures to assist in translation efforts. The mobile application will have a simple user interface with a login page, menu screen and camera. The application will utilize YOLOv5, OpenCV, and Tensorflow for the machine learning model and LabelIMG for the data capture. 
+Our project will be a mobile application built in Android Studio. It will utilize a phone or tablet's camera to analyze hand gestures in real-time with the assistance of a Machine Learning model that is trained on recognizing sign language motions. It will then compare the gestures with a library of pre-recorded gestures to assist in translation efforts. The mobile application will have a simple user interface with a login page, menu screen and camera. The application will utilize Firebase for the login authentication, LabelIMG for the data captureYOLOv5, and OpenCV, and Tensorflow for the machine learning model. 
 
 ***
 
@@ -73,8 +73,8 @@ Our project will be a mobile application built in Android Studio. It will utiliz
 
 <table style="width:100%" border="1" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original-wordmark.svg" width="100"><br />MongoDB</td>
-   
+    <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg"
+width="100"><br />FireBase</td>
   </tr>
 </table>
 
