@@ -82,8 +82,8 @@ Our project will be a mobile application built in Android Studio. It will utiliz
 
 <table style="width:100%" border="1" cellspacing="1" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src= https://github.com/htmw/2024S-Async/assets/120429178/a85b17bb-7a2e-4e00-8255-b3d7494e5c1c"
- width="100"><br />MediaPipe</td>
+    <td align="center" valign="center"><img src ="https://github.com/htmw/2024S-Async/assets/120429178/5a7e8b5d-c702-4d23-9630-c29cac9e056d"
+width="100"><br />YOLOv5</td>
     <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original-wordmark.svg" width="100"><br />OpenCV</td>
     <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original-wordmark.svg" width="100"><br />TensorFlow</td>
     
