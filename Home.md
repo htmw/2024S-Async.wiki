@@ -97,8 +97,9 @@ width="100"><br />YOLOv5</td>
 ## Application Manuals
 
 ### SignIt Technical Paper   
-[View Technical Paper as PDF]()
-| [Download Technical Paper as Word Document]()      
+[View Technical Paper as PDF](https://github.com/htmw/2024S-Async/files/14892095/SignIT_TechnicalPaperPDF.pdf)
+| [Download Technical Paper as Word Document](https://github.com/htmw/2024S-Async/files/14892099/SignIT_Technical_Paper_Deliverable_3.docx)
+      
 
 ***
 # CS691 Deliverables
