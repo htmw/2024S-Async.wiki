@@ -178,8 +178,9 @@ width="100"><br />YOLOv5</td>
 
 
 ## Acceptance Criteria
-[View Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2024S-Async/files/14532114/Acceptance_Criteria_SignIt-1.pdf)
-<br />[View Acceptance Criteria Spreadsheet as Excel Workbook](https://github.com/htmw/2024S-Async/files/14532111/Acceptance_Criteria_SignIt.1.xlsx)
+[View Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2024S-Async/files/14892025/Acceptance_Criteria_SignIt_sprint3.pdf)
+<br />[View Acceptance Criteria Spreadsheet as Excel Workbook](https://github.com/htmw/2024S-Async/files/14892027/Acceptance_Criteria_SignIt_sprint3.xlsx)
+
 
 
 ## Application Test Cases
