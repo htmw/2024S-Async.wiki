@@ -159,7 +159,7 @@ width="100"><br />YOLOv5</td>
 
 
 ## Architecture Diagram
-[Conceptual Diagram](https://github.com/htmw/2024S-Async/files/14878890/ConceptualArchitectureModelSprint3.pdf)
+[Conceptual Diagram](https://github.com/htmw/2024S-Async/assets/120429178/178963ec-a31a-47b7-b4ab-6f9db1f99621)
 <br >[Sequence Diagram](https://github.com/htmw/2024S-Async/files/14542930/SequenceDiagram.pdf)
 <br >[Class Diagram (UML Diagram)](https://github.com/htmw/2024S-Async/files/14827192/Class_UML_Diagram.pdf)
 
