@@ -129,8 +129,9 @@ width="100"><br />YOLOv5</td>
 
 2.a [Watch Deliverable 3 Presentation Video]()
 | [Download Deliverable 3 Presentation Video]()
-<br />2b. [View Deliverable 3 Presentation Slides as PDF]()
-| [Download Deliverable 3 Presentation Slides as PowerPoint]()
+<br />2b. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14895402/Deliverable3SlidesPDF.pdf)
+| [Download Deliverable 3 Presentation Slides as PowerPoint]
+
 <br />2c. [Prototype](https://www.figma.com/file/T69lVDZ4oEmE5jSkzoquN9/SignIt-Prototype?type=whiteboard&node-id=0%3A1&t=TqcwBQDfAWzZ1G6r-1)
 <br />2d. [Watch Demo Video]() | [Download Demo Video]()
 <br />2e. [Sprint 3 Source Code](https://github.com/htmw/2024S-Async.git)
