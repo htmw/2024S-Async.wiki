@@ -127,7 +127,7 @@ width="100"><br />YOLOv5</td>
 
 ### Sprint 3
 
-2.a [Watch Deliverable 3 Presentation Video]()
+2.a [Watch Deliverable 3 Presentation Video](https://youtu.be/xRIaA-E3cBg)
 | [Download Deliverable 3 Presentation Video]()
 <br />2b. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14895402/Deliverable3SlidesPDF.pdf)
 | [Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Async/files/14895422/Deliverable.3.PPT.pptx)
