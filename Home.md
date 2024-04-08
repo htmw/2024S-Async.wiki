@@ -140,6 +140,7 @@ width="100"><br />YOLOv5</td>
 <br />3d. [Watch Demo Video](https://www.youtube.com/watch?v=Cb5cyhw58aQ) | [Download Demo Video](https://github.com/htmw/2024S-Async/assets/120429178/70252323-22eb-4fc6-adfb-d9e67d6acb31)
 <br />3e. [Sprint 3 Source Code](https://github.com/htmw/2024S-Async.git)
 
+### Sprint 4
 4.a [Watch Deliverable 4 Presentation Video]()
 | [Download Deliverable 4 Presentation Video]()
 <br />4b. [View Deliverable 3 Presentation Slides as PDF]()
@@ -164,7 +165,7 @@ width="100"><br />YOLOv5</td>
 3. [Watch Sprint 3 Retrospective Video](https://youtu.be/971rM6xNack) | [Download Sprint 3 Retrospective Video](https://github.com/htmw/2024S-Async/assets/120429178/86609a2f-b8bf-44b8-b33d-39ec105bb40d)
 <br />3a. [View Sprint 3 Retrospective Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14878885/Retrospective3Slides.pdf)
 
-4. [Watch Sprint 4 Retrospective Video]() | [Download Sprint 4 Retrospective Video])
+4. [Watch Sprint 4 Retrospective Video]() | [Download Sprint 4 Retrospective Video]()
 <br />4a. [View Sprint 4 Retrospective Presentation Slides as PDF]()
 
 ## Team Working Agreement
