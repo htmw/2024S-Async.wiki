@@ -96,10 +96,15 @@ width="100"><br />YOLOv5</td>
 
 ## Application Manuals
 
+### Installation Manual
+[View Installation Manual as PDF]()
+| [Download Installation Manual as Word Document]()
+
 ### SignIt Technical Paper   
 [View Technical Paper as PDF](https://github.com/htmw/2024S-Async/files/14892095/SignIT_TechnicalPaperPDF.pdf)
 | [Download Technical Paper as Word Document](https://github.com/htmw/2024S-Async/files/14892099/SignIT_Technical_Paper_Deliverable_3.docx)
       
+
 
 ***
 # CS691 Deliverables
@@ -127,19 +132,26 @@ width="100"><br />YOLOv5</td>
 
 ### Sprint 3
 
-2.a [Watch Deliverable 3 Presentation Video](https://youtu.be/xRIaA-E3cBg)
+3.a [Watch Deliverable 3 Presentation Video](https://youtu.be/xRIaA-E3cBg)
 | [Download Deliverable 3 Presentation Video](https://github.com/htmw/2024S-Async/assets/120429178/7814cc53-26aa-4e93-b12a-50c0875e161e)
-<br />2b. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14895402/Deliverable3SlidesPDF.pdf)
+<br />3b. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14895402/Deliverable3SlidesPDF.pdf)
 | [Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Async/files/14895422/Deliverable.3.PPT.pptx)
-<br />2c. [Prototype](https://www.figma.com/file/T69lVDZ4oEmE5jSkzoquN9/SignIt-Prototype?type=whiteboard&node-id=0%3A1&t=TqcwBQDfAWzZ1G6r-1)
-<br />2d. [Watch Demo Video](https://www.youtube.com/watch?v=Cb5cyhw58aQ) | [Download Demo Video](https://github.com/htmw/2024S-Async/assets/120429178/70252323-22eb-4fc6-adfb-d9e67d6acb31)
-<br />2e. [Sprint 3 Source Code](https://github.com/htmw/2024S-Async.git)
+<br />3c. [Prototype](https://www.figma.com/file/T69lVDZ4oEmE5jSkzoquN9/SignIt-Prototype?type=whiteboard&node-id=0%3A1&t=TqcwBQDfAWzZ1G6r-1)
+<br />3d. [Watch Demo Video](https://www.youtube.com/watch?v=Cb5cyhw58aQ) | [Download Demo Video](https://github.com/htmw/2024S-Async/assets/120429178/70252323-22eb-4fc6-adfb-d9e67d6acb31)
+<br />3e. [Sprint 3 Source Code](https://github.com/htmw/2024S-Async.git)
+
+4.a [Watch Deliverable 4 Presentation Video]()
+| [Download Deliverable 4 Presentation Video]()
+<br />4b. [View Deliverable 3 Presentation Slides as PDF]()
+| [Download Deliverable 4 Presentation Slides as PowerPoint]()
+<br />4c. [MVP Demo Video]() | [Download MVP Demo Video]()
+<br />4d. [MVP Source Code](https://github.com/htmw/2024S-Async.git)
 
 ## Sprint Burndown Charts and Completed Tasks
 [Sprint 1 Completed Tasks as PDF](https://github.com/htmw/2024S-Async/files/14517906/Sprint1CompletedTasks.pdf)
 <br />[Sprint 2 Burndown Chart and Completed Tasks as PDF](https://github.com/htmw/2024S-Async/files/14517759/Sprint2BurnoutChart_TasksPDF.pdf)
 <br />[Sprint 3 Burndown Chart and Completed Tasks as PDF](https://github.com/htmw/2024S-Async/files/14829543/Sprint3BurndownChartPDF.pdf)
-
+<br />[Sprint 4 Burndown Chart and Completed Tasks as PDF]()
 
 ## Retrospectives
 
@@ -149,9 +161,11 @@ width="100"><br />YOLOv5</td>
 2. [Watch Sprint 2 Retrospective Video](https://youtu.be/gN-ifYpWkTg) | [Download Sprint 2 Retrospective Video](https://github.com/htmw/2024S-Async/assets/120429178/a617c2e7-256e-4b49-9a21-9586737d80c7) 
 <br />2a. [View Sprint 2 Retrospective Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14544289/Retrospective2Slides.pdf)
 
-2. [Watch Sprint 3 Retrospective Video](https://youtu.be/971rM6xNack) | [Download Sprint 3 Retrospective Video](https://github.com/htmw/2024S-Async/assets/120429178/86609a2f-b8bf-44b8-b33d-39ec105bb40d)
-<br />2a. [View Sprint 3 Retrospective Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14878885/Retrospective3Slides.pdf)
+3. [Watch Sprint 3 Retrospective Video](https://youtu.be/971rM6xNack) | [Download Sprint 3 Retrospective Video](https://github.com/htmw/2024S-Async/assets/120429178/86609a2f-b8bf-44b8-b33d-39ec105bb40d)
+<br />3a. [View Sprint 3 Retrospective Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14878885/Retrospective3Slides.pdf)
 
+4. [Watch Sprint 4 Retrospective Video]() | [Download Sprint 4 Retrospective Video])
+<br />4a. [View Sprint 4 Retrospective Presentation Slides as PDF]()
 
 ## Team Working Agreement
 [Teamwork Agreement as PDF](https://github.com/htmw/2024S-Async/files/14824895/CapstoneTeamAgreement.pdf)
@@ -161,10 +175,9 @@ width="100"><br />YOLOv5</td>
 
 ## Architecture Diagram
 [Conceptual Diagram](https://github.com/htmw/2024S-Async/assets/120429178/b550c3de-615c-4238-ba8e-e830e8f2e7ca)
-)
 <br >[Sequence Diagram](https://github.com/htmw/2024S-Async/files/14542930/SequenceDiagram.pdf)
 <br >[Class Diagram (UML Diagram)](https://github.com/htmw/2024S-Async/files/14827192/Class_UML_Diagram.pdf)
-
+<br >[Use Case Diagram]()
 
 # Additional Project Artifacts
 
