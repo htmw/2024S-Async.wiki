@@ -188,8 +188,9 @@ width="100"><br />YOLOv5</td>
 <br />[Persona 3](https://github.com/htmw/2024S-Async/files/14501768/Persona3Slide.pdf)
 
 ## User Stories
-[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024S-Async/files/14829560/UserStoriesUpdatedpdf.pdf)
-<br />[View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2024S-Async/files/14829558/UserStoriesExcelUpdated.xlsx)
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024S-Async/files/15068727/UserStoriesUpdated4_22_2024.pdf)
+<br />[View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2024S-Async/files/15068730/UserStoriesUpdated4_22_2024.xlsx)
+
 
 
 ## Acceptance Criteria
