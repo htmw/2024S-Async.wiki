@@ -178,7 +178,7 @@ width="100"><br />YOLOv5</td>
 [Conceptual Diagram](https://github.com/htmw/2024S-Async/assets/120429178/b550c3de-615c-4238-ba8e-e830e8f2e7ca)
 <br >[Sequence Diagram](https://github.com/htmw/2024S-Async/files/14542930/SequenceDiagram.pdf)
 <br >[Class Diagram (UML Diagram)](https://github.com/htmw/2024S-Async/files/14827192/Class_UML_Diagram.pdf)
-<br >[Use Case Diagram]()
+<br >[Use Case Diagram](https://github.com/htmw/2024S-Async/files/15068693/UseCaseDiagram.pdf)
 
 # Additional Project Artifacts
 
