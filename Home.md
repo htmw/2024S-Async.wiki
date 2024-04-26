@@ -97,16 +97,18 @@ width="100"><br />YOLOv5</td>
 ## Application Manuals
 
 ### Installation Manual
-[View Installation Manual as PDF]()
+[View Installation Manual as PDF]
 | [Download Installation Manual as Word Document]()
+
 
 ### Code Documentation
 [View Code Documentation as PDF](https://github.com/htmw/2024S-Async/files/15124209/Sprint4CodeSlides.pdf)
 
 
 ### SignIt Technical Paper   
-[View Technical Paper as PDF](https://github.com/htmw/2024S-Async/files/14892095/SignIT_TechnicalPaperPDF.pdf)
-| [Download Technical Paper as Word Document](https://github.com/htmw/2024S-Async/files/14892099/SignIT_Technical_Paper_Deliverable_3.docx)
+[View Technical Paper as PDF](https://github.com/htmw/2024S-Async/files/15124352/SignIt_Technical_Paper_Deliverable_4.pdf)
+| [Download Technical Paper as Word Document](https://github.com/htmw/2024S-Async/files/15124355/SignIT_Technical_Paper_Deliverable_4.docx)
+
       
 
 
