@@ -173,7 +173,8 @@ width="100"><br />YOLOv5</td>
 <br />3a. [View Sprint 3 Retrospective Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14878885/Retrospective3Slides.pdf)
 
 4. [Watch Sprint 4 Retrospective Video]() | [Download Sprint 4 Retrospective Video]()
-<br />4a. [View Sprint 4 Retrospective Presentation Slides as PDF]()
+<br />4a. [View Sprint 4 Retrospective Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/15172756/RetrospectivePDF.pdf)
+
 
 ## Team Working Agreement
 [Teamwork Agreement as PDF](https://github.com/htmw/2024S-Async/files/15083077/CapstoneTeamAgreement.pdf)
