@@ -172,7 +172,7 @@ width="100"><br />YOLOv5</td>
 3. [Watch Sprint 3 Retrospective Video](https://youtu.be/971rM6xNack) | [Download Sprint 3 Retrospective Video](https://github.com/htmw/2024S-Async/assets/120429178/86609a2f-b8bf-44b8-b33d-39ec105bb40d)
 <br />3a. [View Sprint 3 Retrospective Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/14878885/Retrospective3Slides.pdf)
 
-4. [Watch Sprint 4 Retrospective Video]() | [Download Sprint 4 Retrospective Video]()
+4. [Watch Sprint 4 Retrospective Video](https://youtu.be/hQYqo38tUOs?si=_2CxnqezwT3OUw_j) | [Download Sprint 4 Retrospective Video]()
 <br />4a. [View Sprint 4 Retrospective Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/15172756/RetrospectivePDF.pdf)
 
 
