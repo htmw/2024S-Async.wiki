@@ -147,7 +147,7 @@ width="100"><br />YOLOv5</td>
 <br />3e. [Sprint 3 Source Code](https://github.com/htmw/2024S-Async.git)
 
 ### Sprint 4
-4.a [Watch Deliverable 4 Presentation Video]()
+4.a [Watch Deliverable 4 Presentation Video](https://youtu.be/uau9OnL4LwM)
 | [Download Deliverable 4 Presentation Video]()
 <br />4b. [View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/15191483/Deliverable.4.PPTSlidesAsPDF.pdf)
 | [Download Deliverable 4 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Async/files/15191474/Deliverable.4.PPTSlidesAsPDF.pptx)
