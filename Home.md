@@ -149,8 +149,8 @@ width="100"><br />YOLOv5</td>
 ### Sprint 4
 4.a [Watch Deliverable 4 Presentation Video]()
 | [Download Deliverable 4 Presentation Video]()
-<br />4b. [View Deliverable 3 Presentation Slides as PDF]()
-| [Download Deliverable 4 Presentation Slides as PowerPoint]()
+<br />4b. [View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/2024S-Async/files/15191483/Deliverable.4.PPTSlidesAsPDF.pdf)
+| [Download Deliverable 4 Presentation Slides as PowerPoint](https://github.com/htmw/2024S-Async/files/15191474/Deliverable.4.PPTSlidesAsPDF.pptx)
 <br />4c. [MVP Demo Video]() | [Download MVP Demo Video]()
 <br />4d. [MVP Source Code](https://github.com/htmw/2024S-Async.git)
 
