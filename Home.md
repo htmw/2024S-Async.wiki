@@ -97,7 +97,8 @@ width="100"><br />YOLOv5</td>
 ## Application Manuals
 
 ### Installation Manual
-[View Installation and Deployment Manual as PDF](https://github.com/htmw/2024S-Async/files/15124368/SignIt_InstallationManual.pdf)
+[View Installation and Deployment Manual as PDF](
+[SignIt_InstallationManual.pdf](https://github.com/htmw/2024S-Async/files/15195584/SignIt_InstallationManual.pdf)
 | [Download Installation and Deployment Manual as Word Document](https://github.com/htmw/2024S-Async/files/15124369/SignIt_InstallationManual.docx)
 
 
